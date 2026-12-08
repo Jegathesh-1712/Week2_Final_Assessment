@@ -1,0 +1,6 @@
+
+Activity,Description,Result,Conclusion
+Activity 1,Token Counting,33 total words; 39 total tokens; overall ratio 0.85,Token count differs from word count
+Activity 2,Monthly AI Cost Estimation,9000 chats; 10800000 input tokens; 2700000 output tokens; input cost $8.10; output cost $12.15; total $20.25,Monthly estimated cost is $20.25 using trainer-provided GPT-5.4 mini pricing
+Activity 3,Temperature Experiment,Five responses at temperature 0 and five responses at temperature 1.0,Temperature 0 produced more consistent responses while temperature 1.0 produced more varied responses
+Activity 4,Hallucination Test,Compared responses with and without uncertainty instructions,The model generated unsupported information in both tests

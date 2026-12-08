@@ -1,0 +1,47 @@
+text,category
+Incorrect invoice amount,
+Charged twice for subscription,billing
+Extra charge on monthly bill,Billing
+Payment failed but money deducted,
+Request for payment refund,Billing
+Need a copy of invoice,Billing
+Incorrect subscription renewal,Billing
+Cannot download payment receipt,Billing
+Late payment fee issue,Billing
+Update billing address,Billing
+Credit card payment not reflected,Billing
+Cancel duplicate invoice,Billing
+Monthly bill higher than expected,Billing
+Laptop keeps restarting,Technical
+Application crashes on opening,
+Cannot connect to company VPN,Technical
+Website displays server error,TECHNICAL
+Printer is not working,Technical
+Software installation failing,Technical
+Computer screen is frozen,Technical
+Unable to upload documents,
+Application running slowly,Technical
+Dashboard displays an error,Technicals
+Keyboard is not responding,Technical
+Login page is not loading,Technical
+Email application keeps crashing,Technical
+Forgot account password,Account
+Unlock employee account,account
+Change registered email address,Account
+Account temporarily suspended,
+Update profile details,Account
+Cannot access employee account,Account
+Reset account password,Account
+Deactivate old account,Account
+Account verification pending,Account
+Update registered phone number,Account
+Restore disabled account,Account
+Cannot access profile settings,Account
+Need a copy of invoice,Billing
+Late payment fee issue,Billing
+Cannot connect to company VPN,Technical
+Software installation failing,Technical
+Login page is not loading,Technical
+Update profile details,Account
+Account verification pending,Account
+Cannot access profile settings,Account
